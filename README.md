@@ -45,3 +45,7 @@ No build step, no server, no special headers required.
 - `index.html` wires the board to the engine and renders the analysis.
 
 Stockfish is GPLv3. chess.js is BSD-2-Clause.
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
